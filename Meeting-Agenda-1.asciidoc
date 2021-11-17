@@ -1,0 +1,17 @@
+## Date/Location: 15/11/2021, Google meet
+
+###  Information Updates/Reminders
+. We'll be working on a project over the next 4-6 weeks.
+. Git, github wikis, Trello, and Slack should all be accessible to everyone.
+
+### Decisions Needed
+. The programming language that the team will use in the project will be decided.
+. Decision on the frameworks that the team will utilize in the project.
+
+### General Items
+. Need a github account for this project.
+. Need github wiki pages to document project details.
+. Need a Trello board created for this project and team.
+. Need a workspace in Slack project to track the time the team uses.
+. Two team members should be assigned to checking code standards. 
+. Two team members should be assigned to check the documentation tool (s). 

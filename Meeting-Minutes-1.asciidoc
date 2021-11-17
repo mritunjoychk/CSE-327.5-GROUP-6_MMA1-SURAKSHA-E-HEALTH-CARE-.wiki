@@ -5,8 +5,15 @@
 
 ## Decisions
 1.  The PHP programming language has been chosen as the project's programming language.
-1. As a FrameWork, Laravel has been chosen.
+1. As a framework, Laravel has been chosen.
 
 ## Actions
 1. Look into at least two code standards.
 1. At least one documentation tool.
+
+
+      Action  	                  Allocated team member(s)	           Deadline 
+1. Research Coding Standards	        RR,SR                              18/11/2021
+2. Documentation Tool                   KM,MC                              18/11/2021
+
+

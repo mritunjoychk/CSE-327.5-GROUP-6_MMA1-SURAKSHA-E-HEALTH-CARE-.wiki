@@ -13,7 +13,7 @@
 
 
       Action  	                  Allocated team member(s)	           Deadline 
-1. Research Coding Standards	        RR,SR                              18/11/2021
-2. Documentation Tool                   KM,MC                              18/11/2021
+1. Research Coding Standards	        RR,SR                              22/11/2021
+2. Documentation Tool                   KM,MC                              22/11/2021
 
 

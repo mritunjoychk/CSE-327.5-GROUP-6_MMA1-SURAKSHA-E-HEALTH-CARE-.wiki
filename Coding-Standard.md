@@ -69,7 +69,7 @@ function checkNum($number)
 
 }
 
-### I### ndentation and spacing:
+###### Indentation and spacing:
 Spacing and indentation should be consistent throughout code. Many developers choose to use 4-space or 2-space indentation. In PHP, each nested statement (e.g., a statement following a "{" brace) should be indented exactly once more than the previous line's indentation
 
 **Example:**

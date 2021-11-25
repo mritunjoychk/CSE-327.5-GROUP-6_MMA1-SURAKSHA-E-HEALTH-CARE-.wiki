@@ -1,4 +1,4 @@
-# Coding Standards: (PHP)
+### # Coding Standards: (PHP)
 ### Naming Conventions:
 
 ### Variable Name:
@@ -13,7 +13,7 @@ $$name_of_the_variable - "Los Angeles";
 $city = "Los Angeles";
 
 
-### Constants Name:
+### ### Constants Name:
 A valid constant name starts with a letter or underscore (no $ sign before the constant name).
 
 **Examples :**
@@ -22,7 +22,7 @@ define("GREETING", "........");
 
 echo GREETING;
 
-### Method Name:
+### ### Method Name:
 A valid method name starts with a letter or underscore, followed by any number of letters, numbers, or underscores.
 
 **Examples:**
@@ -38,7 +38,7 @@ function foo($arg_1, $arg_2, /* ..., */ $arg_n)
 }
 
 
-### Class Name:
+######  Class Name:
 A valid class name starts with a letter or underscore, followed by any number of letters, numbers, or underscores.
 
 **Example:**
@@ -51,7 +51,7 @@ class SimpleClass
 
 }
 
-### Exception Name:
+### ### Exception Name:
 Because exceptions should be classes, the class naming convention applies here.
 
 **Example:**
@@ -69,7 +69,7 @@ function checkNum($number)
 
 }
 
-### Indentation and spacing:
+### I### ndentation and spacing:
 Spacing and indentation should be consistent throughout code. Many developers choose to use 4-space or 2-space indentation. In PHP, each nested statement (e.g., a statement following a "{" brace) should be indented exactly once more than the previous line's indentation
 
 **Example:**

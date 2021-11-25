@@ -13,7 +13,7 @@ $$name_of_the_variable - "Los Angeles";
 $city = "Los Angeles";
 
 
-### Constraints Name:
+### Constants Name:
 A valid constant name starts with a letter or underscore (no $ sign before the constant name).
 
 **Examples :**
@@ -66,6 +66,7 @@ function checkNum($number)
     throw new Exception("Value must be 1 or below");
 
   }
+
 }
 
 ### Indentation and spacing:

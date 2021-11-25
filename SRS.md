@@ -8,13 +8,12 @@
 4.  Mritunjoy Chakraborty - 1911943042
 
 ## Revision History
-
- Revision      Date	      Authors
-    1	   10/11/2021	   Raiyan Rafsan
-    2	   17/11/2021	   Komol Nath
-    3	   17/11/2021	   Sunjid Rahman
-    4	   15/11/2021	   Mritunjoy Chakraborty
-
+*   ###  Revision       Date	        Authors
+*        1	     10/11/2021	      Raiyan Rafsan 
+*        2	     17/11/2021	      Sunjid Rahman
+*        3	     15/11/2021	      Mritunjoy Chakraborty
+*        4           26/11/2021       Komol Nath
+ 
 
 
 # 1. **Introduction**
@@ -68,13 +67,59 @@ As it is a web application, so the whole system will be working on the software 
 #  3.	System Features
 ## 3.1 Functional Requirements
 
-###  Initial Step-By-Step Description for Users:
-
-Firstly, the user has to log in via email and password. By logging in, they can access the user interface. Then, they can view the doctor list, blood donor list, and medicine list options. In the doctor list, they can get the information about the doctors and make an appointment. In the blood donor list, they can contact with the donor. In the medicine list, they can order the medicine.
-
-### Initial Step-By-Step Description for Admin:
-Firstly, Admin has to log in via admin id and password. By logging in, they can access the admin interface. Then, they can add and update the doctor list, blood donor list, and medicine list information. Also, they can view which customers order the medicine. Then, the admin can forward to the delivery section and from delivery, the section rider delivers the medicine.
-
+## 1. As a user, I want to create a profile and login to the system so that I can use the platform. 
+### Confirmation: 
+*  Users can create a profile by using their name, email address, phone 
+* number, blood group, age and password. 
+* A registered account login to the system by using email address and 
+* password. 
+*  By using one email address, user can create only one account. 
+ ## 2. As a user, I want to order medicine in online. 
+### Confirmation: 
+ * User has to search for medicines from online shop. 
+*  User can view the medicine price. 
+*  If the medicines are available then they can select and add these medicines in the cart. 
+*  After adding medicines into the cart to confirm their order, they have to give email, phone number and mailing address for delivered the medicine. 
+## 3. As a user, I want to make appointment to the doctor. 
+### Confirmation: 
+ * User can see the doctor list into the system. 
+*  They can see which doctor is available on which day. 
+*  They can search the doctor by using doctor name or department. 
+*  They can make appointment as per their requirement. 
+*  They will be notified through a mail before the appointment day. 
+## 4. As a user, I want to donate/request for blood from the system. 
+### Confirmation: 
+ * User can see the blood donor list into the system. 
+*  They can contact with blood donors and then they can request for blood. 
+ * Also user can request for donor by sending an email. 
+## 5. As an admin, I want to login into the system. 
+### Confirmation: 
+ * Admin can login to the system by using admin id and password. 
+*  Admin can see the doctor list, medicine list, blood donor list. 
+*  Also admin can see the admin request page. 
+*  Admin can verify by seeing admin request page. 
+## 6. As an admin, I want to update the doctor list. 
+### Confirmation: 
+*  Admin can see the doctor list. 
+*  If any doctor wants to register to the website then they can request through mail and then admin can add their profile to the system. 
+*  They can update the doctor list. 
+*  They also can delete the any information. 
+## 7. As an admin, I want to update the medicine list. 
+### Confirmation: 
+*  Admin can see the medicine list. 
+*  They can add the new medicine into the medicine list. 
+*  They can update the medicine price into the list. 
+*  Medicine list will be updated through the generic name of the medicine. 
+## 8. As an admin, I want to update the blood donor list. 
+### Confirmation:
+ * Admin can see the blood donor list. 
+*  They can add the new donor into the donor list. 
+*  They also can delete the donor from the list. 
+ 
+## 9. As an admin, I want to see the ordered medicine list. 
+### Confirmation: 
+ * Admin can receive the medicine order list by one by one user. 
+*  They can delete the order if they can see any medicines are not available in the shop.
 # System Feature 2 (and so on)
 
 ## 4.Other Nonfunctional Requirements
@@ -96,10 +141,10 @@ All administrative and data input operators have unique logins, so the system ca
 
 ## 4.4	Software Quality Attributes
 
-AVAILABILITY: The system must be operational at all times.
-CORRECTNESS:  A bug-free software that meets the client's exact needs and expectations.
-MAINTAINABILITY: The ability to maintain, modify, and update information in order to correct system faults.
-USABILITY: software can be used again and again without distortion.
-ACCESSIBILITY: The administrator and many other users can access the system but the access level is controlled for each user according to their work scope.
+* AVAILABILITY: The system must be operational at all times.
+*  CORRECTNESS:  A bug-free software that meets the client's exact needs and expectations.
+*  MAINTAINABILITY: The ability to maintain, modify, and update information in order to correct system faults.
+* USABILITY: Software can be used again and again without distortion.
+*  ACCESSIBILITY: The administrator and many other users can access the system but the access level is controlled for each user according to their work scope.
  
 

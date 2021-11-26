@@ -2,19 +2,18 @@
 ### Naming Conventions:
 
 ### Variable Name:
-PHP allows you to use dynamic variable names, called variable variables. You can name a variable with the value stored in another variable. That is, one variable contains the name of another variable.
-
-For example, suppose you want to construct a variable named $city with the value Los Angeles. You can use the following statement:
+PHP allows you to use dynamic variable names, called variable variables. You may give a variable a name based on the value of another variable. In other words, one variable holds the name of another.
+For example, suppose you want to construct a variable named $city with the value Dhaka. You can use the following statement:
 
 $name_of_the_variable = "city";
 
-$$name_of_the_variable - "Los Angeles";
+$$name_of_the_variable - "Dhaka";
 
-$city = "Los Angeles";
+$city = "Dhaka";
 
 
 ### ### Constants Name:
-A valid constant name starts with a letter or underscore (no $ sign before the constant name).
+The name of a valid constant must begin with a letter or an underscore.(no $ sign before the constant name).
 
 **Examples :**
 
@@ -23,8 +22,7 @@ define("GREETING", "........");
 echo GREETING;
 
 ### ### Method Name:
-A valid method name starts with a letter or underscore, followed by any number of letters, numbers, or underscores.
-
+Any amount of letters, numerals, or underscores can follow a letter or underscore in a valid method name.
 **Examples:**
 
 function foo($arg_1, $arg_2, /* ..., */ $arg_n)
@@ -39,8 +37,7 @@ function foo($arg_1, $arg_2, /* ..., */ $arg_n)
 
 
 ######  Class Name:
-A valid class name starts with a letter or underscore, followed by any number of letters, numbers, or underscores.
-
+Any number of letters, digits, or underscores can follow a letter or underscore in a valid class name.
 **Example:**
 
 class SimpleClass
@@ -52,8 +49,7 @@ class SimpleClass
 }
 
 ### ### Exception Name:
-Because exceptions should be classes, the class naming convention applies here.
-
+Because exceptions should be treated as classes, the naming standard for classes applies.
 **Example:**
 
 function checkNum($number) 
@@ -70,7 +66,7 @@ function checkNum($number)
 }
 
 ###### Indentation and spacing:
-Spacing and indentation should be consistent throughout code. Many developers choose to use 4-space or 2-space indentation. In PHP, each nested statement (e.g., a statement following a "{" brace) should be indented exactly once more than the previous line's indentation
+Indentation and spacing should be constant throughout the code. Many programmers prefer a 4-space or 2-space indentation. Each layered statement in PHP is called a nested statement. (e.g., a statement following a "{" brace) should be indented exactly once more than the previous line's indentation
 
 **Example:**
 

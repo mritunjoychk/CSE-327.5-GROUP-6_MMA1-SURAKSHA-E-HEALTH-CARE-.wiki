@@ -2,7 +2,7 @@
 ### Naming Conventions:
 
 ### Variable Name:
-PHP allows you to use dynamic variable names, called variable variables. You may give a variable a name based on the value of another variable. In other words, one variable holds the name of another.
+PHP allows us to use dynamic variable names, called variable variables. We may give a variable a name based on the value of another variable. In other words, one variable holds the name of another.
 For example, suppose you want to construct a variable named $city with the value Dhaka. You can use the following statement:
 
 $name_of_the_variable = "city";
@@ -66,8 +66,7 @@ function checkNum($number)
 }
 
 ###### Indentation and spacing:
-Indentation and spacing should be constant throughout the code. Many programmers prefer a 4-space or 2-space indentation. Each layered statement in PHP is called a nested statement. (e.g., a statement following a "{" brace) should be indented exactly once more than the previous line's indentation
-
+Indentation and spacing should be constant throughout the code. Many programmers prefer a 4-space or 2-space indentation. Each layered statement in PHP is called a nested statement. 
 **Example:**
 
 function foo()

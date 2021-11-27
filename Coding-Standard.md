@@ -3,7 +3,7 @@
 
 ### Variable Name:
 PHP allows us to use dynamic variable names, called variable variables. We may give a variable a name based on the value of another variable. In other words, one variable holds the name of another.
-For example, suppose you want to construct a variable named $city with the value Dhaka. You can use the following statement:
+For example, suppose we want to construct a variable named $city with the value Dhaka. You can use the following statement:
 
 $name_of_the_variable = "city";
 

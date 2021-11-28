@@ -33,7 +33,7 @@ Too many requests from users at the same time might cause the server to slow dow
 2. Unsuccessful: Due to network error, user can’t get the emergency service.
 3. Exception: Stay in the same page if possible.
 
-### Title: Consult with doctor
+##  Title: Consult with doctor
 **Actor:** User
 ### Scenario:
 1. To make an appointment, the user must provide their name, age, email address, and type of emergency.
@@ -59,13 +59,13 @@ Too many requests from users at the same time might cause the server to slow dow
 3. Exception: If at all feasible, stay on the same page.
 
 
-### Title: Search  Medicine
+## Title: Search  Medicine
 **Actor:** User
-Scenario:
+### Scenario:
 1. To find similar drug brands, the user must enter the generic name of the medicine.
 2. The user has the option of searching by drug name.
 3. The pharmaceutical indication can be viewed by the user.
-4. The price of the drug may be viewed by the user.
+4. The price of the drug viewed by the user.
 ### Exception:
 1. The server cannot handle an excessive number of requests.
 2. If there are too many users online at the same moment, the server may become overburdened.

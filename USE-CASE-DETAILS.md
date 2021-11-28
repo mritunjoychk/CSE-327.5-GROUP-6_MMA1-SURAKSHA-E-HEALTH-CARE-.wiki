@@ -15,6 +15,53 @@
 1. Successful: Successfully login to the site.
 2. Unsuccessful: Due to network work error, user and admin are unable to login.
 3. Exception: Carefully logged out.
+## Title: Blood Service.
+**Actor:** User
+### Scenario:
+1.	The user must pick between donating and requesting.
+2.	To request or give blood, the user must provide his or her name, age, blood group, NID number/Passport number/Birth Certificate number, contact number, email address, and location.
+3.	If the user wishes to give blood, he or she can look at the list of requests.
+4.	The user can look for blood by blood group to see whether it's available.
+### Exception:
+1.	The server cannot handle an excessive number of requests.
+2.	Server traffic can be caused by having too many users online at the same time.
+3.	Error with user input.
+### Precondition:
+1.	Users have gadgets that can connect to the internet.
+2.	Users have access to the internet.
+3.	Users are accustomed with online browsing and have the ability to engage with the website.
+4.	The user has created an account on the system.
+5.	To request or give blood, users must be logged into the system.
+### Postcondition:
+1.	Successful: The user was able to request or give plasma.
+2.	Unsuccessful: Users are unable to request or give blood due to a server malfunction. The user will get an error notice, and the system will prompt them to try again.
+3.	Exception: Stay on the same page.
+## Title: Order Medicine
+**Actor:** User
+### Scenario:
+1.	To order medicine, the user must provide his or her name, age, blood group, NID number/Passport number/Birth Certificate number, contact number, email address, and location.
+2.	User has to choose the medicine he/she want to order.
+3.	The user must enter the quantity of drugs he wishes to order.
+4.	User have to choose the how he wanted pay the price. (ex. Cash on delivery or online payment )
+5.	A confirmation email will be sent after succussing the order.
+6.	After receiving the order, another email will be sent regarding confirmation of the receiving.
+### Exception:
+1.	The server cannot handle an excessive number of requests.
+2.	Server traffic can be caused by having too many users online at the same time.
+3.	Error in User Input.
+### Precondition:
+1.	The users are able to read and write in English.
+2.	Users have gadgets that can connect to the internet.
+3.	Users have access to the internet.
+4.	Users are accustomed with online browsing and have the ability to engage with the website.
+5.	The user has created an account on the system.
+6.	To order tests from home, the user must be logged into the system.
+### Postcondition:
+1.	Successful: The user was able to order successfully.
+2.	Unsuccessful: Users are unable to order due to lack of medicine.
+3.	Exception: Stay on the same page.
+
+
 ## Title: Get Emergency Services
 **Actor:** User
 ### Scenario:

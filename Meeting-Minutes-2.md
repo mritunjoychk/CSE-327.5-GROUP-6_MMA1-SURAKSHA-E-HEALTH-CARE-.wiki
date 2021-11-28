@@ -13,4 +13,4 @@
 *  Complete User Interface design draft for each function.
 
 
-![](https://github.com/mritunjoychk/CSE-327.5-GROUP-6_MMA1-SURAKSHA-E-HEALTH-CARE-/blob/main/ACD2.JPG)
+![](https://github.com/mritunjoychk/CSE-327.5-GROUP-6_MMA1-SURAKSHA-E-HEALTH-CARE-/blob/main/MM2Actions.JPG)

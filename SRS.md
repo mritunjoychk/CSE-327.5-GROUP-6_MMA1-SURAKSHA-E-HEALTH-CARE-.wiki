@@ -18,7 +18,7 @@
 
 # 1. **Introduction**
 ### _1.1	Purpose_
-"Suraksha," an online healthcare system, makes patient management easier and more efficient. Some online appointment scheduling systems include patient health record management as part of the package. The company can develop a single location where patients' data can be saved, updated, managed, and analyzed.
+"Suraksha," an online healthcare system, makes patient management easier and more efficient. Some online appointment scheduling systems include patient health record management as part of the packages. The company can develop a single location where patients' data can be saved, updated, managed, and analyzed.
 
 
 ### 1.2	**Intended Audience and Reading Suggestions**

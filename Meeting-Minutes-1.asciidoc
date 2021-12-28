@@ -1,5 +1,5 @@
  Date/Location: 15/11/2021, Google meet
- Attendees: Sunjid Rahman (SR), Raiyan Rafsan (RR), Mritunjoy Chakraborty (MC), Komol Nath(KM)
+ Attendees: Sunjid Rahman (SR), Raiyan Rafsan (RR), Mritunjoy Chakraborty (MC), Komol Nath(KN)
  Start Time: 6 pm
  End Time: 8 pm
 
@@ -14,6 +14,6 @@
 
       Action  	                  Allocated team member(s)	           Deadline 
 1. Research Coding Standards	        RR,SR                              22/11/2021
-2. Documentation Tool                   KM,MC                              22/11/2021
+2. Documentation Tool                   KN,MC                              22/11/2021
 
 

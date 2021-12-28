@@ -10,7 +10,7 @@
 
 ### General Items
 . Need a github account for this project.
-. Need github wiki pages to document project details.
+. Need github wiki pages to document project detail.
 . Need a Trello board created for this project and team.
 . Need a workspace in Slack project to track the time the team uses.
 . Two team members should be assigned to checking code standards. 

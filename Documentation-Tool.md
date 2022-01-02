@@ -1,11 +1,11 @@
-# Documentation Tool: phpDocumentor
+# Documentation Tool: doxygen
 ## Installation Process:
-Follow the instructions described in the following YouTube video. The given link will redirect you to youtube.
-> Link: [Installation](https://www.youtube.com/watch?v=4121K5bI2C0&t=210s)
-## Using Sphinx:
-To get an idea of how to generate documentation from php source codes using the "phpDocumentor" documentation tool, follow the procedures shown in the YouTube video. 
+Follow the instructions described in the following YouTube video. The given link will redirect you to the download.
+> Link: [Installation](https://www.doxygen.nl/files/doxygen-1.9.3-setup.exe)
+## Using doxywizard:
+To get an idea of how to generate documentation from php source codes using the "doxygen" documentation tool, follow the procedures shown in the YouTube video. 
 Given link will redirect you into youtube:
-> Link: [Using phpDocumentor](https://www.youtube.com/watch?v=4121K5bI2C0&t=210s)
+> Link: [Using doxygen](https://www.youtube.com/watch?v=M6vqbvXnwG4&ab_channel=JayconSystems)
 
 ## Source Code Documentation Example:
 ### Source Code:
